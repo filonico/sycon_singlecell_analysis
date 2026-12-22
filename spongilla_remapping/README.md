@@ -14,3 +14,7 @@ The repository contains the following:
 | [`pipeline.sh`](./pipeline.sh) | Code documentation and script execution. |
 
 Where relevant, additional `README.md` files are available within the subderectories.
+
+> [!WARNING]
+>
+> Large data and object files will be made available on a dedicated public repository upon publication.

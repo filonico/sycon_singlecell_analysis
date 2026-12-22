@@ -18,3 +18,7 @@ The repository is structured into three main folders:
 - [`spongilla_remapping/`](./spongilla_remapping/) contains all the scripts and data for the re-analysis of the *S. lacustris* single-cell dataset, which consists of re-mapping raw reads to the newly realesed reference genome.
 
 Each folder contains its own `README.md` file.
+
+> [!WARNING]
+>
+> Large data and object files will be made available on a dedicated public repository upon publication.

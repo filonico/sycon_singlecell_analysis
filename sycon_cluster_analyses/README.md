@@ -4,9 +4,7 @@ This folder contains all the scripts and data used for the annotation and molecu
 
 > [!WARNING]
 >
-> TO EDIT
->
-> Data and objects that can't be stored on GitHub because of their size, are available into this XXX repository.
+> Large data and object files will be made available on a dedicated public repository upon publication.
 
 ## Repository content
 The repository contains the following:
